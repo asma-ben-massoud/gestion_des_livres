@@ -1,0 +1,3 @@
+.chalice/deployments/
+test_env/
+__pycache__/**/*
